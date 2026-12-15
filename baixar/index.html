@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar o NIKS</title>
+<meta name="description" content="Baixe o NIKS no seu celular.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">NIKS<span>.</span></a>
+    <ul>
+      <li><a href="/#sobre">Sobre</a></li>
+      <li><a href="/#funcionalidades">Funcionalidades</a></li>
+      <li><a href="/#faq">Dúvidas</a></li>
+      <li><a href="/#contato">Contato</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="legal">
+  <div class="wrap">
+    <h1>Baixar o NIKS</h1>
+    <p id="msg">Escolha a loja do seu celular.</p>
+    <p><a class="btn" href="https://apps.apple.com/br/app/niks-app-de-skincare/id6760590018">Baixar na App Store</a></p>
+    <p id="android">Para Android, em breve no Google Play.</p>
+  </div>
+</main>
+<script>
+// Quando o app estiver publicado no Google Play, troque para true.
+var ANDROID_NO_AR = false;
+var PLAY = "https://play.google.com/store/apps/details?id=com.niksaiapp.app";
+var ua = navigator.userAgent;
+if (ANDROID_NO_AR) document.getElementById("android").innerHTML = '<a class="btn" href="' + PLAY + '">Baixar no Google Play</a>';
+if (/iPhone|iPad|iPod/.test(ua)) location.replace("https://apps.apple.com/br/app/niks-app-de-skincare/id6760590018");
+else if (/Android/.test(ua)) {
+  if (ANDROID_NO_AR) location.replace(PLAY);
+  else document.getElementById("msg").textContent = "O NIKS para Android está chegando.";
+}
+</script>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p><strong>NIKS TECNOLOGIA LTDA</strong></p>
+      <p>CNPJ 70.451.775/0001-69</p>
+      <p>Rua Conselheiro Cotegipe, 261, Sala 03, Belenzinho, São Paulo/SP, CEP 03058-000</p>
+      <p><a href="mailto:support@niksaiapp.com">support@niksaiapp.com</a></p>
+    </div>
+    <div>
+      <p><a href="/">Início</a></p>
+      <p><a href="/termos/">Termos de Uso</a></p>
+      <p><a href="/privacidade/">Política de Privacidade</a></p>
+      <p>© 2026 NIKS TECNOLOGIA LTDA</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

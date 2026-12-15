@@ -31,21 +31,26 @@
     <ul>
       <li><strong>Dados de cadastro:</strong> nome, e-mail e identificador de login (e-mail e senha, Google ou Apple).</li>
       <li><strong>Fotos do rosto:</strong> imagens que você envia para a análise da pele. Por serem dados biométricos, são tratadas como dados sensíveis.</li>
-      <li><strong>Respostas do questionário:</strong> idade, preocupações com a pele, objetivos, hábitos (como sono, hidratação e exposição ao sol), rotina atual e alergias informadas.</li>
-      <li><strong>Fotos de produtos e refeições:</strong> imagens e links que você envia para análise.</li>
-      <li><strong>Conversas com o NIKS Coach:</strong> mensagens enviadas no chat do app.</li>
-      <li><strong>Dados de uso e do aparelho:</strong> telas acessadas, eventos de uso, versão do app, sistema operacional, fuso horário e token para notificações.</li>
-      <li><strong>Dados de assinatura:</strong> status da assinatura informado pela Apple. Não recebemos os dados do seu cartão.</li>
+      <li><strong>Respostas do questionário:</strong> data de nascimento ou idade, tipo de pele, preocupações com a pele, objetivos, hábitos (como hidratação, exposição ao sol, protetor solar e maquiagem) e rotina atual.</li>
+      <li><strong>Dados de saúde:</strong> se você está grávida, amamentando ou tentando engravidar, se usa isotretinoína, alergias e reações a produtos, uso de ácidos ou retinol, e as condições da pele identificadas na análise. São dados sensíveis e servem para evitar recomendações inadequadas para você.</li>
+      <li><strong>Outras fotos:</strong> produtos, espinhas ou lesões que você quiser mostrar, fotos de progresso e fotos que você publicar em grupos.</li>
+      <li><strong>Conversas com o NIKS Coach:</strong> mensagens e fotos enviadas no chat do app. Evite incluir informações que você não queira compartilhar.</li>
+      <li><strong>Dados de uso e do aparelho:</strong> telas acessadas, eventos de uso, modelo do aparelho, versão do app, sistema operacional, idioma, fuso horário e token para notificações.</li>
+      <li><strong>Gravação de telas do app:</strong> em parte das sessões, gravamos a navegação para corrigir erros e melhorar o app. Ficam ocultos as imagens, as câmeras, os campos de digitação, o chat, o seu nome e o seu e-mail. Outros textos da tela, como as opções que você toca, podem aparecer.</li>
+      <li><strong>Identificadores de publicidade:</strong> usados para medir o resultado dos nossos anúncios. No iPhone, só com a sua permissão. No Android, você pode apagar ou redefinir o ID de publicidade nas configurações do aparelho.</li>
+      <li><strong>Dados de assinatura:</strong> compras e status da assinatura informados pela App Store ou pelo Google Play. Não recebemos os dados do seu cartão.</li>
     </ul>
 
     <h2>2. Para que usamos os dados</h2>
     <ul>
       <li>Gerar a análise da pele, o Niks Score, a rotina personalizada e as recomendações de produtos.</li>
-      <li>Analisar produtos e refeições que você enviar e responder às suas perguntas no NIKS Coach.</li>
+      <li>Analisar os produtos que você enviar e responder às suas perguntas no NIKS Coach.</li>
       <li>Guardar o seu histórico para mostrar a evolução da pele.</li>
       <li>Enviar lembretes da rotina, quando você autorizar as notificações.</li>
       <li>Gerenciar a sua conta e a sua assinatura.</li>
       <li>Melhorar o app, corrigir erros e garantir a segurança.</li>
+      <li>Verificar se fotos publicadas em grupos têm conteúdo ofensivo.</li>
+      <li>Medir o resultado dos nossos anúncios.</li>
       <li>Cumprir obrigações legais.</li>
     </ul>
 
@@ -55,16 +60,28 @@
     <h2>4. Compartilhamento</h2>
     <p>Não vendemos dados pessoais. Compartilhamos dados apenas com fornecedores que nos ajudam a operar o serviço, sempre no limite do necessário:</p>
     <ul>
-      <li>serviços de inteligência artificial que processam as imagens e textos para gerar as análises;</li>
-      <li>serviços de hospedagem e banco de dados;</li>
-      <li>serviços de gestão de assinaturas e de análise de uso do app;</li>
-      <li>a Apple, que processa os pagamentos da assinatura;</li>
+      <li><strong>OpenAI</strong> e <strong>Anthropic</strong>: inteligência artificial que processa fotos, respostas e mensagens para gerar as análises, a rotina e as respostas do chat;</li>
+      <li><strong>Replicate</strong>: recorte do fundo das fotos de produtos;</li>
+      <li><strong>Supabase</strong>: banco de dados e armazenamento das fotos;</li>
+      <li><strong>Expo</strong>, <strong>Apple</strong> e <strong>Google</strong>: envio de notificações e login;</li>
+      <li><strong>Mixpanel</strong>: análise de uso e gravação de telas, com o seu nome, o seu e-mail e dados do seu perfil no app, como tipo e nota da pele;</li>
+      <li><strong>Superwall</strong>, <strong>RevenueCat</strong> e <strong>Adapty</strong>: ofertas, compras e status da assinatura;</li>
+      <li><strong>Paywallo</strong> e <strong>Meta</strong>: medição de anúncios;</li>
+      <li>a <strong>App Store</strong> (Apple) ou o <strong>Google Play</strong>, que processam o pagamento da assinatura;</li>
       <li>autoridades, quando exigido por lei ou ordem judicial.</li>
     </ul>
     <p>Alguns desses fornecedores ficam fora do Brasil. Nesses casos, a transferência internacional segue as hipóteses previstas no art. 33 da LGPD.</p>
 
     <h2>5. Por quanto tempo guardamos</h2>
-    <p>Guardamos os dados enquanto a sua conta estiver ativa. Se você excluir a conta, apagamos os dados pessoais, inclusive as fotos, exceto o que precisarmos manter para cumprir obrigações legais, pelo prazo que a lei exigir.</p>
+    <p>Guardamos os dados, <strong>inclusive as fotos do rosto</strong>, enquanto a sua conta existir. As fotos ficam guardadas para você acompanhar o seu histórico.</p>
+    <p>Quando você exclui a conta, apagamos o seu perfil, as suas fotos, análises, rotina e conversas. Podem continuar guardados:</p>
+    <ul>
+      <li>registros de compra, para cumprir obrigações legais e resolver cobranças;</li>
+      <li>registros técnicos de erros, denúncias feitas em grupos e cupons usados;</li>
+      <li>dados de uso e de compra nos fornecedores citados acima, que você pode pedir para apagar por e-mail;</li>
+      <li>cópias de segurança, até serem substituídas automaticamente.</li>
+    </ul>
+    <p>Os serviços de inteligência artificial podem guardar por um período limitado o que recebem, conforme as regras de cada um. Veja como <a href="/excluir-conta/">excluir a sua conta</a>.</p>
 
     <h2>6. Seus direitos</h2>
     <p>Você pode, a qualquer momento, pedir: confirmação de que tratamos seus dados; acesso aos dados; correção; anonimização, bloqueio ou eliminação; portabilidade; informação sobre com quem compartilhamos; e revogação do consentimento. Basta escrever para <a href="mailto:support@niksaiapp.com">support@niksaiapp.com</a>. Respondemos em até 15 dias.</p>
@@ -73,7 +90,7 @@
     <p>Usamos medidas técnicas e organizacionais para proteger os dados, como conexão criptografada, controle de acesso e armazenamento em provedores com padrões de segurança reconhecidos.</p>
 
     <h2>8. Menores de idade</h2>
-    <p>O NIKS é destinado a pessoas com 18 anos ou mais. Não coletamos de propósito dados de menores. Se identificarmos esse caso, os dados serão apagados.</p>
+    <p>O NIKS é destinado a pessoas com 13 anos ou mais. Menores de 18 anos devem usar o app com a autorização dos pais ou responsáveis, que podem pedir acesso aos dados ou a exclusão pelo e-mail <a href="mailto:support@niksaiapp.com">support@niksaiapp.com</a>. Não coletamos de propósito dados de menores de 13 anos. Se identificarmos esse caso, os dados serão apagados.</p>
 
     <h2>9. Mudanças nesta Política</h2>
     <p>Podemos atualizar esta Política. Quando a mudança for relevante, avisaremos no app ou por e-mail. A data da última atualização fica no topo desta página.</p>
@@ -94,6 +111,7 @@
     <div>
       <p><a href="/">Início</a></p>
       <p><a href="/termos/">Termos de Uso</a></p>
+      <p><a href="/excluir-conta/">Excluir conta</a></p>
       <p>© 2026 NIKS TECNOLOGIA LTDA</p>
     </div>
   </div>
